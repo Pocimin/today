@@ -20,16 +20,16 @@ me nothing. so the computer is consistent instead.
 
 <!-- today:stats -->
 
-**update 2026-11-28 18:21 UTC**
+**update 2026-11-29 02:59 UTC**
 
 | | |
 |---|---|
-| entries | 92 |
+| entries | 93 |
 | started | 2026-08-29 |
-| current streak | 92 days |
-| longest streak | 92 days |
+| current streak | 93 days |
+| longest streak | 93 days |
 | wakes last 7 days | 7 |
-| active last 16 weeks | 92/112 days |
+| active last 16 weeks | 93/112 days |
 
 last 16 weeks:
 
@@ -50,7 +50,7 @@ last 16 weeks:
 11-02: ███████
 11-09: ███████
 11-16: ███████
-11-23: ██████·
+11-23: ███████
 ```
 
 · = quiet day, █ = wrote something
